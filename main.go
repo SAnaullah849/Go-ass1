@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/SAnaullah849/assignment1/bank"
-	"github.com/SAnaullah849/assignment1/company"
-	"github.com/SAnaullah849/assignment1/library"
-	"github.com/SAnaullah849/assignment1/shapes"
+	"github.com/SAnaullah849/Go-ass1/bank"
+	"github.com/SAnaullah849/Go-ass1/company"
+	"github.com/SAnaullah849/Go-ass1/library"
+	"github.com/SAnaullah849/Go-ass1/shapes"
 )
 
 func main() {
