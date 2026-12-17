@@ -1,5 +1,5 @@
 ﻿# AI Usage
 
-Used GitHub Copilot through the Copilot SDK in VS Code to create the project scaffold, implement the Go packages and menus, write the documentation, and perform build validation.
+I wrote the program logic myself. I used ChatGPT for help with some functions, checking the assignment requirements, updating the README samples, and setting the Go module path.
 
-The submitted code was reviewed and corrected by me for the assignment requirements. I can explain each package and exercise.
+I ran and tested the code myself.
